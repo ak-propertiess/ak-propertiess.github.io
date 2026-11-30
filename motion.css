@@ -205,3 +205,56 @@ footer{background:#f4f0e7;border-top:1px solid #ded7c9}.admin-launch{background:
 @media(max-width:380px){.area-grid{grid-template-columns:1fr}.enquiry-row{grid-template-columns:1fr}}
 @media(hover:none),(prefers-reduced-motion:reduce){.help-card:hover,.area-card:hover{transform:none;box-shadow:none}}
 
+/* Estate Collection: low-distraction ambient movement and property-led presentation. */
+.luxury-collection{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 82% 12%,#64735e 0,#3b5143 36%,#24372d 76%);color:#f8f5ec}
+.luxury-inner{position:relative;z-index:1;max-width:1240px;margin:0 auto}
+.luxury-ambient{position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none}
+.luxury-orbit{position:absolute;display:block;border:1px solid #d7bf8050;border-radius:50%;transform:rotate(-28deg);animation:lux-orbit-drift 30s ease-in-out infinite alternate}
+.luxury-orbit-one{width:min(72vw,900px);height:min(27vw,330px);right:-12%;top:6%}
+.luxury-orbit-two{width:min(60vw,740px);height:min(23vw,270px);right:-4%;top:12%;border-color:#fff2;animation-duration:38s;animation-direction:alternate-reverse}
+.luxury-glow{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(42px);background:#c7aa6940;animation:lux-glow-float 17s ease-in-out infinite alternate}
+.luxury-glow-one{right:8%;top:5%}.luxury-glow-two{left:-8%;bottom:-18%;width:360px;height:230px;background:#9cad7730;animation-delay:-8s}
+.luxury-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative}
+.luxury-heading .eyebrow{color:#d4c5a4}
+.luxury-heading h2{margin:16px 0 0;color:#f7f3e9;font:500 clamp(38px,4.4vw,58px)/1.08 var(--display);letter-spacing:-2.6px}
+.luxury-heading h2 em{color:#d7c394}
+.luxury-heading>p{max-width:330px;margin:0 0 5px;color:#e1e4d9;font-size:12px;line-height:1.85}
+.luxury-category-ribbon{position:relative;display:flex;align-items:center;gap:16px;width:max-content;max-width:100%;margin:31px 0 24px;padding:11px 15px;border:1px solid #e0d2af50;color:#e7ddc3;background:#ffffff09;backdrop-filter:blur(8px);font-size:9px;letter-spacing:1.2px;text-transform:uppercase;overflow:hidden}
+.luxury-category-ribbon::after{content:"";position:absolute;inset:-50% auto -50% -30%;width:20%;background:linear-gradient(90deg,transparent,#fff2,transparent);transform:skewX(-24deg);animation:lux-ribbon-shine 8s ease-in-out infinite}
+.luxury-category-ribbon i{width:3px;height:3px;border-radius:50%;background:#d5bd83}
+.luxury-property-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:stretch}
+.luxury-property-card{min-width:0;overflow:hidden;border:1px solid #e7dcc052;background:#f7f4eb;box-shadow:0 14px 40px #13251c30;color:#24332a;transform:translateY(0);transition:transform .45s var(--motion-ease),box-shadow .45s,border-color .35s}
+.luxury-property-card:hover{transform:translateY(-7px);border-color:#dec688;box-shadow:0 25px 54px #10231d55}
+.luxury-card-image{position:relative;overflow:hidden;aspect-ratio:1.55;background:#526558}
+.luxury-card-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#101b1715 0%,transparent 48%,#101b1775 100%);pointer-events:none}
+.luxury-card-image>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--motion-ease),filter .6s}
+.luxury-property-card:hover .luxury-card-image>img{transform:scale(1.055);filter:saturate(1.06)}
+.luxury-photo-placeholder{width:100%;height:100%;background:radial-gradient(ellipse at 50% 20%,#b9ae83,#72816b 45%,#34493b 100%);position:relative;overflow:hidden}
+.luxury-photo-placeholder::before{content:"";position:absolute;left:14%;right:14%;bottom:0;height:56%;background:linear-gradient(135deg,#ddd4bb,#a8a88d 50%,#677763);clip-path:polygon(0 35%,35% 35%,35% 0,76% 0,76% 35%,100% 35%,100% 100%,0 100%);box-shadow:0 0 40px #fff3}
+.luxury-photo-placeholder::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 28%,#fff3 42%,transparent 57%);transform:translateX(-100%);animation:lux-ribbon-shine 9s ease-in-out infinite}
+.luxury-badge{position:absolute;z-index:1;left:14px;top:14px;padding:8px 10px;border:1px solid #ead8a58c;background:#25392fdf;color:#f4e8c5;font-size:8px;font-weight:700;letter-spacing:1.25px;text-transform:uppercase;backdrop-filter:blur(8px)}
+.luxury-photo-action{position:absolute;z-index:2;right:13px;bottom:12px;padding:9px 11px;border:1px solid #ffffff99;background:#1d2c24bb;color:#fff;font-size:9px;cursor:pointer;transition:background .25s,transform .25s}
+.luxury-photo-action:hover{background:#1d2c24;transform:translateY(-2px)}
+.luxury-photo-action span{margin-left:8px}
+.luxury-property-body{padding:19px 19px 17px}
+.luxury-property-body .property-location{color:#7b806f}
+.luxury-property-body h3{min-height:48px;margin:9px 0;color:#29372e;font:500 18px/1.35 var(--display);letter-spacing:-.35px}
+.luxury-price{color:#526a50;font:600 14px var(--display)}
+.luxury-specs{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:13px;padding-top:12px;border-top:1px solid #e4dfd2;color:#777d70;font-size:9px}
+.luxury-specs span+span::before{content:"·";margin-right:12px;color:#aa9a72}
+.luxury-view-more{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:16px;padding:12px 0 0;border:0;border-top:1px solid #e4dfd2;background:none;color:#526754;font-size:10px;font-weight:700;cursor:pointer;text-align:left}
+.luxury-view-more span{transition:transform .25s}
+.luxury-view-more:hover span{transform:translate(3px,-2px)}
+.luxury-empty{display:grid;justify-items:center;gap:14px;margin-top:22px;padding:25px;border:1px solid #e7dcc052;background:#ffffff0a;text-align:center;backdrop-filter:blur(8px)}
+.luxury-empty[hidden]{display:none}
+.luxury-empty-mark{color:#ddc991;font-size:24px;animation:lux-mark-pulse 5s ease-in-out infinite}
+.luxury-empty p{margin:0;color:#f4f0e6;font:400 15px var(--serif)}
+.luxury-empty .button-light{padding:12px 15px}
+@keyframes lux-orbit-drift{from{transform:rotate(-28deg) translate3d(0,0,0)}to{transform:rotate(-20deg) translate3d(-2%,8px,0)}}
+@keyframes lux-glow-float{from{transform:translate3d(0,0,0) scale(.95);opacity:.6}to{transform:translate3d(-18px,14px,0) scale(1.08);opacity:.9}}
+@keyframes lux-ribbon-shine{0%,25%{transform:translateX(-120%)}65%,100%{transform:translateX(600%)}}
+@keyframes lux-mark-pulse{0%,100%{transform:rotate(0) scale(1);opacity:.75}50%{transform:rotate(18deg) scale(1.12);opacity:1}}
+@media(max-width:900px){.luxury-property-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.luxury-heading>p{max-width:270px}}
+@media(max-width:650px){.luxury-heading{display:block}.luxury-heading>p{margin-top:15px}.luxury-heading h2{font-size:42px}.luxury-category-ribbon{gap:10px;font-size:8px;letter-spacing:.8px;margin:24px 0 17px}.luxury-property-grid{grid-template-columns:1fr;gap:14px}.luxury-card-image{aspect-ratio:1.45}.luxury-property-body h3{min-height:0}.luxury-orbit-one{width:130vw;height:55vw;top:8%}.luxury-orbit-two{width:105vw;height:44vw;top:11%}}
+@media(prefers-reduced-motion:reduce){.luxury-orbit,.luxury-glow,.luxury-category-ribbon::after,.luxury-photo-placeholder::after,.luxury-empty-mark{animation:none!important}.luxury-property-card,.luxury-card-image>img,.luxury-view-more span{transition:none!important}}
+
